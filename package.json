@@ -1,0 +1,15 @@
+{
+  "name": "coding-test-graphql-api",
+  "version": "1.0.0",
+  "description": "Apollo GraphQL API for the backend coding test.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.1.0",
+    "graphql": "^16.11.0"
+  }
+}
